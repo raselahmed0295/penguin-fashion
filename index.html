@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguin Fashion</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <style>
+        .bebas-neue-regular {
+            font-family: "Bebas Neue", sans-serif;
+            font-weight: 400;
+            font-style: normal; 
+        }       
+
+    </style>
+</head>
+<body>
+   <header class="bg-[#fffbf0] px-6 pb-20">
+        <nav class="flex justify-between items-center lg:w-[60%] mx-auto">
+            <div class="logo w-72 my-11">
+                <img src="./images/icons/logo.png" alt="">
+            </div>
+            <div class="nav-items lg:flex gap-16 hidden">
+                <a href="#">Home</a>
+                <a href="#">Product</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="lg:hidden"><img src="./images/icons/bar-menu.png" alt=""></div>
+        </nav>
+        <div class="hero lg:flex mx-auto lg:w-[60%] justify-between items-center space-y-10">
+            <div class="text-content space-y-5">
+                <h1 class="text-5xl lg:text-8xl bebas-neue-regular uppercase"><span class="text-[#fabe4c]">Be the penguins </span><br> of Winter</h1>
+                <p class="text-description leading-6">Lorem Ipsum is simply dummy text of the <br>printing and typesetting industry.</p>
+                <div class="flex">
+                    <button class="button px-9 py-4 rounded-xl bg-gradient-to-b from-[#a4bc46] to-[#85a019] uppercase text-white font-bold">
+                        <img class="inline size-9 mr-2" src="./images/icons/shopping-cart 1.png" alt="">BUY NOW</button>
+                </div>
+            </div>
+            <div class="image-content">
+                <img src="./images/model.png" alt="">
+            </div>
+        </div>
+   </header>
+   <main class="lg:w-[60%] mx-auto px-6">
+    <section class="women">
+        <h2 class="section-title uppercase text-5xl bebas-neue-regular my-16">WoMan Jacket</h2>
+        <div class="container lg:flex justify-between items-center">
+            <div class="card w-96 shadow-lg p-5 space-y-4">
+                <div class="card-img bg-[#f1f1f1] p-6">
+                    <img src="./images/jacket-1.png" alt="">
+                </div>
+                <h2 class="card-title text-2xl font-robot font-bold">Yellow Coat Jacket </h2>
+                <p class="card-description">Lorem Ipsum is simply dummy text of the <br> printing and typesetting industry.</p>
+                <div class="card-footer flex justify-between items-center">
+                    <h2 class="product-price text-4xl text-[#fabe4c] font-extrabold">$234</h2>
+                    <div class="flex">
+                        <button class="button px-9 py-4 rounded-xl bg-gradient-to-b from-[#a4bc46] to-[#85a019] uppercase text-white font-bold">
+                            <img class="inline size-9 mr-2" src="./images/icons/shopping-cart 1.png" alt="">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card w-96 shadow-lg p-5 space-y-4">
+                <div class="card-img bg-[#f1f1f1] p-6">
+                    <img src="./images/jacket-2.png" alt="">
+                </div>
+                <h2 class="card-title text-2xl font-robot font-bold">Ladies Jacket</h2>
+                <p class="card-description">Lorem Ipsum is simply dummy text of the <br> printing and typesetting industry.</p>
+                <div class="card-footer flex justify-between items-center">
+                    <h2 class="product-price text-4xl text-[#fabe4c] font-extrabold">$234</h2>
+                    <div class="flex">
+                        <button class="button px-9 py-4 rounded-xl bg-gradient-to-b from-[#a4bc46] to-[#85a019] uppercase text-white font-bold">
+                            <img class="inline size-9 mr-2" src="./images/icons/shopping-cart 1.png" alt="">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card w-96 shadow-lg p-5 space-y-4">
+                <div class="card-img bg-[#f1f1f1] p-6">
+                    <img src="./images/jacket-3.png" alt="">
+                </div>
+                <h2 class="card-title text-2xl font-robot font-bold">Woman Leather Jacket</h2>
+                <p class="card-description">Lorem Ipsum is simply dummy text of the <br> printing and typesetting industry.</p>
+                <div class="card-footer flex justify-between items-center">
+                    <h2 class="product-price text-4xl text-[#fabe4c] font-extrabold">$234</h2>
+                    <div class="flex">
+                        <button class="button px-9 py-4 rounded-xl bg-gradient-to-b from-[#a4bc46] to-[#85a019] uppercase text-white font-bold">
+                            <img class="inline size-9 mr-2" src="./images/icons/shopping-cart 1.png" alt="">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    <section class="men">
+        <h2 class="section-title uppercase text-5xl bebas-neue-regular my-16">Man Jacket</h2>
+        <div class="container lg:flex justify-between items-center">
+            <div class="card w-96 shadow-lg p-5 space-y-4">
+                <div class="card-img bg-[#f1f1f1] p-6">
+                    <img src="./images/jacket-4.png" alt="">
+                </div>
+                <h2 class="card-title text-2xl font-robot font-bold">Snowboard Jacket Mens</h2>
+                <p class="card-description">Lorem Ipsum is simply dummy text of the <br> printing and typesetting industry.</p>
+                <div class="card-footer flex justify-between items-center">
+                    <h2 class="product-price text-4xl text-[#fabe4c] font-extrabold">$234</h2>
+                    <div class="flex">
+                        <button class="button px-9 py-4 rounded-xl bg-gradient-to-b from-[#a4bc46] to-[#85a019] uppercase text-white font-bold">
+                            <img class="inline size-9 mr-2" src="./images/icons/shopping-cart 1.png" alt="">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card w-96 shadow-lg p-5 space-y-4">
+                <div class="card-img bg-[#f1f1f1] p-6">
+                    <img src="./images/jacket-5.png" alt="">
+                </div>
+                <h2 class="card-title text-2xl font-robot font-bold">Man Leather Jackets</h2>
+                <p class="card-description">Lorem Ipsum is simply dummy text of the <br> printing and typesetting industry.</p>
+                <div class="card-footer flex justify-between items-center">
+                    <h2 class="product-price text-4xl text-[#fabe4c] font-extrabold">$234</h2>
+                    <div class="flex">
+                        <button class="button px-9 py-4 rounded-xl bg-gradient-to-b from-[#a4bc46] to-[#85a019] uppercase text-white font-bold">
+                            <img class="inline size-9 mr-2" src="./images/icons/shopping-cart 1.png" alt="">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card w-96 shadow-lg p-5 space-y-4">
+                <div class="card-img bg-[#f1f1f1] p-6">
+                    <img src="./images/jacket-6.png" alt="">
+                </div>
+                <h2 class="card-title text-2xl font-robot font-bold">Man Casual Jackets</h2>
+                <p class="card-description">Lorem Ipsum is simply dummy text of the <br> printing and typesetting industry.</p>
+                <div class="card-footer flex justify-between items-center">
+                    <h2 class="product-price text-4xl text-[#fabe4c] font-extrabold">$234</h2>
+                    <div class="flex">
+                        <button class="button px-9 py-4 rounded-xl bg-gradient-to-b from-[#a4bc46] to-[#85a019] uppercase text-white font-bold">
+                            <img class="inline size-9 mr-2" src="./images/icons/shopping-cart 1.png" alt="">BUY NOW</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    <section class="bottom lg:flex justify-between items-center my-32">
+        <div class="content">
+            <div class="card flex shadow-lg gap-9 p-6 rounded-2xl items-center">
+                <div class="card-icon w-20">
+                    <img src="./images/icons/house.png" alt="">
+                </div>
+                <div class="card-content">
+                    <h2 class="card-title text-2xl mb-3 font-bold">Find the Perfect Fit</h2>
+                    <p class="card-description">Everybody is different, which is why we <br>offer styles for every body.</p>
+                </div>
+            </div>
+            <div class="card flex shadow-lg gap-9 p-6 rounded-2xl items-center">
+                <div class="card-icon w-20">
+                    <img src="./images/icons/box.png" alt="">
+                </div>
+                <div class="card-content">
+                    <h2 class="card-title text-2xl mb-3 font-bold">Free Exchanges</h2>
+                    <p class="card-description">Everybody is different, which is why we <br>offer styles for every body.</p>
+                </div>
+            </div>
+            <div class="card flex shadow-lg gap-9 p-6 rounded-2xl items-center">
+                <div class="card-icon w-20">
+                    <img src="./images/icons/question.png" alt="">
+                </div>
+                <div class="card-content">
+                    <h2 class="card-title text-2xl mb-3 font-bold">Contact Our Seller</h2>
+                    <p class="card-description">Everybody is different, which is why we <br>offer styles for every body.</p>
+                </div>
+            </div>
+        </div>
+        <div class="image lg:w-[50%] mt-8">
+            <img src="./images/shopping.png" alt="">
+        </div>
+    </section>
+   </main>
+   <footer class="bg-gray-800 min-h-20">
+        <div class="my-auto flex justify-center items-center">
+            <h3 class="text-white text-2xl mt-6">All rights reserved @ 2025</h3>
+        </div>
+   </footer>
+</body>
+</html>
